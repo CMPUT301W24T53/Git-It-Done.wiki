@@ -1,9 +1,6 @@
-## User stories links
-
-// Insert links to the stories here
-
 ## User stories
 // template
-| User Story Id | 12345678 |
-|------------|---------------|
-| User Goal | write a user story |
+| User Story Id | Story Description | Risk | Story Points |
+|------------|---------------|------|------|
+| 12345678 | write a user story | Low | 700 |
+| 12345679 | write a user story | Med | 99912357877 |
