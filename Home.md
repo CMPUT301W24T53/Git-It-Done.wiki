@@ -9,3 +9,6 @@
 * zxie8 yeaka
 
 ## Project Part 2 
+1. [CRC Cards](https://github.com/CMPUT301W24T53/Git-It-Done/wiki/CRC-Cards)
+2. [UI Mockup/Storyboard](https://github.com/CMPUT301W24T53/Git-It-Done/wiki/UI-Mockup-%7C-Storyboard)
+3. [User Stories / Product Backlog](https://github.com/CMPUT301W24T53/Git-It-Done/wiki/User-Stories-%7C-Product-Backlog)
