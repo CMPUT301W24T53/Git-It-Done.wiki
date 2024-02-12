@@ -21,7 +21,6 @@
 | Responsibilities | Collaborators |
 |-----|-----|
 | Create unique QR code in database | QRDB |
-| Store created QR codes in database | QRDB |
 
 ### AttendanceTracker
 | Responsibilities | Collaborators |
