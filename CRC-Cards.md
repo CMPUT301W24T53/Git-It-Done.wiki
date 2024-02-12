@@ -39,7 +39,13 @@
 ### QRDB
 | Responsibilities | Collaborators |
 |-----|-----|
-| Store created QR codes ||
+| Store created QR codes |
+
+### QRDBConnector
+| Responsibilities | Collaborators |
+|-----|-----|
+| Connects to the Firebase Firestore database| QRDB |
+
 
 ## Attendee
 
@@ -67,6 +73,12 @@
 | Store list of all attendees for an event ||
 | Store information regarding whether an attendee has checked in ||
 | Store number of times each attendee has signed into an event ||
+
+### AttendeeDBConnector
+| Responsibilities | Collaborators |
+|-----|-----|
+| Connects to the Firebase Firestore database| AttendeeDB |
+
 
 ## Both
 
