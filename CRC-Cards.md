@@ -34,7 +34,7 @@
 ### PosterGenerator
 | Responsibilities | Collaborators |
 |-----|-----|
-| Upload event poster providing visual information to attendees ||
+| Create event poster providing visual information to attendees ||
 
 ### QRDB
 | Responsibilities | Collaborators |
