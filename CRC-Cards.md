@@ -57,6 +57,16 @@
 
 ## Administrator
 
+### AdministratorRemove
 | Responsibilities | Collaborators |
 |-----|-----|
-| Be a class | Other classes |
+| Be able to remove events | Other classes |
+| Be able to remove profiles | Other classes |
+| Be able to remove images | Other classes |
+
+### AdministratorBrowse
+| Responsibilities | Collaborators |
+|-----|-----|
+| Be able to browse events | Other classes |
+| Be able to browse profiles | Other classes |
+| Be able to browse images | Other classes |
