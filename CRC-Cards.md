@@ -27,7 +27,7 @@
 ### PosterGenerator
 | Responsibilities | Collaborators |
 |-----|-----|
-| Upload event poster providing visual information to attendees | Collaborators |
+| Upload event poster providing visual information to attendees |-----|
 
 ## Attendee
 
