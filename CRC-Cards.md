@@ -8,52 +8,72 @@
 
 ## Organizer
 
-### QRCodeManager
+### EventManager
 | Responsibilities | Collaborators |
 |-----|-----|
-| Create new event and generate unique QR code for attendee check-in |-----|
-| Reuse existing QR code for attendee check-in |-----|
-| Share generator QR code image to other apps to enable emailing or updating documents with the QR code |-----|
-| Create new event and generate unique promotional QR code which links to event description and event poster in app |-----|
+| Create new event with a unique QR code for attendee check-in | QRGenerator |
+| Reuse existing QR code for attendee check-in | QRDB |
+| Create new event and generate unique promotional QR code which links to event description and event poster in app | QRGenerator, PosterGenerator |
+| Share generator QR code image to other apps to enable emailing or updating documents with the QR code ||
+
+
+### QRGenerator
+| Responsibilities | Collaborators |
+|-----|-----|
+| Store unique QR code in database | QRDB |
+| Create unique QR code for attendee check-in ||
 
 ### AttendanceTracker
 | Responsibilities | Collaborators |
 |-----|-----|
-| View list of attendees who have checked into event |  |
-| Track real-time attendance and alert organizer for important milestones |-----|
-| See how many times an attendee has checked into an event |-----|
-| View on a map where attendees are checking in from |-----|
+| View list of attendees who have checked into event | AttendeeDB |
+| See how many times an attendee has checked into an event | AttendeeDB |
+| Track real-time attendance and alert organizer for important milestones ||
+| View on a map where attendees are checking in from ||
 
 ### PosterGenerator
 | Responsibilities | Collaborators |
 |-----|-----|
-| Upload event poster providing visual information to attendees |-----|
+| Upload event poster providing visual information to attendees ||
+
+### QRDB
+| Responsibilities | Collaborators |
+|-----|-----|
+| Store created QR codes ||
 
 ## Attendee
 
 ### AttendeeCheckIn
 | Responsibilities | Collaborators |
 |-----|-----|
-| Check-in by scanning QR code | Other classes |
+| Increase number of times an attendee has checked in to an event| AttendeeDB |
+| Check-in by scanning QR code | QRDB |
 
 ### AttendeeProfileManager
 | Responsibilities | Collaborators |
 |-----|-----|
-| Allows for attendee to upload profile pictures | Other classes |
-| Allows for attendee to remove profile pictures | Other classes |
-| Allows for attendee to update personal information such as name, homepage, and contact information | Other classes |
+| Allows for attendee to upload profile pictures ||
+| Allows for attendee to remove profile pictures ||
+| Allows for attendee to update personal information such as name, homepage, and contact information ||
 
 ### AttendeeNotifications
 | Responsibilities | Collaborators |
 |-----|-----|
-| Receives push notification from event organizers containing important updates | Other classes |
+| Receives push notification from event organizers containing important updates ||
+
+### AttendeeDB
+| Responsibilities | Collaborators |
+|-----|-----|
+| Store list of all attendees for an event ||
+| Store information regarding whether an attendee has checked in ||
+| Store number of times each attendee has signed into an event ||
 
 ## Both
 
 ### GeolocationToggle
 | Responsibilities | Collaborators |
 |-----|-----|
-| Allow for toggling of geolocation tracking for event verification | Other classes |
+| Allow for toggling of geolocation tracking for event verification ||
 
 ## Administrator
 
@@ -67,6 +87,6 @@
 ### AdministratorBrowse
 | Responsibilities | Collaborators |
 |-----|-----|
-| Be able to browse events | Other classes |
-| Be able to browse profiles | Other classes |
-| Be able to browse images | Other classes |
+| Be able to browse events ||
+| Be able to browse profiles ||
+| Be able to browse images ||
