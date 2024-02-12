@@ -20,8 +20,8 @@
 ### QRGenerator
 | Responsibilities | Collaborators |
 |-----|-----|
-| Store unique QR code in database | QRDB |
-| Create unique QR code for attendee check-in ||
+| Create unique QR code in database | QRDB |
+| Store created QR codes in database | QRDB |
 
 ### AttendanceTracker
 | Responsibilities | Collaborators |
