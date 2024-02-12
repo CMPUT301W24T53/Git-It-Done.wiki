@@ -80,9 +80,9 @@
 ### AdministratorRemove
 | Responsibilities | Collaborators |
 |-----|-----|
-| Be able to remove events | Other classes |
-| Be able to remove profiles | Other classes |
-| Be able to remove images | Other classes |
+| Be able to remove events ||
+| Be able to remove profiles ||
+| Be able to remove images ||
 
 ### AdministratorBrowse
 | Responsibilities | Collaborators |
