@@ -31,15 +31,29 @@
 
 ## Attendee
 
+### AttendeeCheckIn
 | Responsibilities | Collaborators |
 |-----|-----|
-| Be a class | Other classes |
+| Check-in by scanning QR code | Other classes |
+
+### AttendeeProfileManager
+| Responsibilities | Collaborators |
+|-----|-----|
+| Allows for attendee to upload profile pictures | Other classes |
+| Allows for attendee to remove profile pictures | Other classes |
+| Allows for attendee to update personal information such as name, homepage, and contact information | Other classes |
+
+### AttendeeNotifications
+| Responsibilities | Collaborators |
+|-----|-----|
+| Receives push notification from event organizers containing important updates | Other classes |
 
 ## Both
 
+### GeolocationToggle
 | Responsibilities | Collaborators |
 |-----|-----|
-| Be a class | Other classes |
+| Allow for toggling of geolocation tracking for event verification | Other classes |
 
 ## Administrator
 
