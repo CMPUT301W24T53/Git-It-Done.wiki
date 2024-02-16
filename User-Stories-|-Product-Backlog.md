@@ -1,3 +1,8 @@
+Risk is assigned using values Low, Medium and High
+Story points are allocated using fibonacci values (1, 2, 3, 5, 8, 13)
+
+
+
 ## User stories
 
 | User Story Id | Story Description | Risk | Story Points | Status | Planned for Half Way |
