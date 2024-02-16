@@ -6,6 +6,6 @@
  - CRC Cards: Thomas
  - Project Backlog: Touch-ups and finalization - Thomas
  - Project Backlog: Added labels, specified acceptance criteria - Alex
- - UI mockups for administrator role: making ui/screens for the app
- - Project backlog: Touch-ups and final edits
+ - UI mockups for administrator role: making ui/screens for the app - Sanika
+ - Project backlog: Touch-ups and final edits - Sanika
 
