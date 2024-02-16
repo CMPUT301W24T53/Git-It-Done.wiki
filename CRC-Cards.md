@@ -68,7 +68,7 @@
 ### AttendeeDBConnector
 | Responsibilities | Collaborators |
 |-----|-----|
-| Connects to the Firebase Firestore database| AttendeeDB |
+| Connects to the Firestore database| AttendeeDB |
 
 
 ## Both
