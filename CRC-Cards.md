@@ -6,6 +6,7 @@
 | Create new event with a unique QR code for attendee check-in | QRGenerator |
 | Reuse existing QR code for attendee check-in | EventDB |
 | Create new event and generate unique promotional QR code which links to event description and event poster in app | QRGenerator, PosterGenerator |
+| Send notifications to attendees for an event | AttendeeDB |
 | Share generator QR code image to other apps to enable emailing or updating documents with the QR code ||
 
 
