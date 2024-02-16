@@ -5,5 +5,5 @@
  - UI storyboard: organizer, finalization, and touch-ups - Dylan
  - CRC Cards: Thomas
  - Project Backlog: Touch-ups and finalization - Thomas
- - Project Backlog: Added labels, specified acceptance criteria for each issue - Alex
+ - Project Backlog: Added labels, specified acceptance criteria - Alex
 
