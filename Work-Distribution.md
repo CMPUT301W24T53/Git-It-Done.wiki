@@ -8,4 +8,7 @@
  - Project Backlog: Added labels, specified acceptance criteria - Alex
  - UI mockups for administrator role: making ui/screens for the app - Sanika
  - Project backlog: Touch-ups and final edits - Sanika
+ - StoryBoard: organizer for attendee's part - Haoze
+ - Mockups: making UI mockups for attendees, organized and add notes to each UI mockup - Haoze
+
 
