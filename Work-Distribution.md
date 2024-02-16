@@ -1,4 +1,6 @@
 ## Project 1
- - Repo created by Dylan
+ - Repo created - Dylan
 ## Project 2
- - Wiki created by Dylan
+ - Wiki created - Dylan
+ - UI storyboard finalization and touch-ups - Dylan
+
