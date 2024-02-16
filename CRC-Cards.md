@@ -20,8 +20,8 @@
 |-----|-----|
 | View list of attendees who have checked into event | AttendeeDB |
 | See how many times an attendee has checked into an event | AttendeeDB |
+| View on a map where attendees are checking in from | AttendeeDB |
 | Track real-time attendance and alert organizer for important milestones ||
-| View on a map where attendees are checking in from ||
 
 ### PosterGenerator
 | Responsibilities | Collaborators |
@@ -32,6 +32,7 @@
 | Responsibilities | Collaborators |
 |-----|-----|
 | Store events with corresponding QR codes ||
+| Store notifications and announcements ||
 
 ### EventDBConnector
 | Responsibilities | Collaborators |
@@ -57,12 +58,13 @@
 ### AttendeeNotifications
 | Responsibilities | Collaborators |
 |-----|-----|
-| Receives push notification from event organizers containing important updates ||
-| View received event announcements and details in app ||
+| Receives push notification from event organizers containing important updates | EventDB |
+| View received event announcements and details in app | EventDB |
 
 ### AttendeeDB
 | Responsibilities | Collaborators |
 |-----|-----|
+| Store attendee check-in location if available | GeolocationToggle |
 | Store list of all attendees for an event ||
 | Store information regarding whether an attendee has checked in ||
 | Store number of times each attendee has signed into an event ||
