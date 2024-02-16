@@ -50,9 +50,9 @@
 ### AttendeeProfileManager
 | Responsibilities | Collaborators |
 |-----|-----|
-| Allows for attendee to upload profile pictures ||
-| Allows for attendee to remove profile pictures ||
-| Allows for attendee to update personal information such as name, homepage, and contact information ||
+| Allows for attendee to update personal information such as name, homepage, and contact information | AttendeeDB |
+| Allows for attendee to upload profile pictures | AttendeeDB |
+| Allows for attendee to remove profile pictures | AttendeeDB |
 
 ### AttendeeNotifications
 | Responsibilities | Collaborators |
@@ -86,12 +86,12 @@
 | Responsibilities | Collaborators |
 |-----|-----|
 | Be able to remove events | EventDB |
-| Be able to remove profiles ||
-| Be able to remove images ||
+| Be able to remove profiles | AttendeeDB |
+| Be able to remove images | AttendeeDB |
 
 ### AdministratorBrowse
 | Responsibilities | Collaborators |
 |-----|-----|
 | Be able to browse events | EventDB |
-| Be able to browse profiles ||
-| Be able to browse images ||
+| Be able to browse profiles | AttendeeDB |
+| Be able to browse images | AttendeeDB |
