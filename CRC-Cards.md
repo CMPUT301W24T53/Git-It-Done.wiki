@@ -58,6 +58,7 @@
 | Responsibilities | Collaborators |
 |-----|-----|
 | Receives push notification from event organizers containing important updates ||
+| View received event announcements and details in app ||
 
 ### AttendeeDB
 | Responsibilities | Collaborators |
