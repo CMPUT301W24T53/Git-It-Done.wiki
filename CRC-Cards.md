@@ -4,7 +4,7 @@
 | Responsibilities | Collaborators |
 |-----|-----|
 | Create new event with a unique QR code for attendee check-in | QRGenerator |
-| Reuse existing QR code for attendee check-in | QRDB |
+| Reuse existing QR code for attendee check-in | EventDB |
 | Create new event and generate unique promotional QR code which links to event description and event poster in app | QRGenerator, PosterGenerator |
 | Share generator QR code image to other apps to enable emailing or updating documents with the QR code ||
 
@@ -12,7 +12,7 @@
 ### QRGenerator
 | Responsibilities | Collaborators |
 |-----|-----|
-| Create unique QR code in database | QRDB |
+| Create unique QR code in database | EventDB |
 
 ### AttendanceTracker
 | Responsibilities | Collaborators |
@@ -27,15 +27,15 @@
 |-----|-----|
 | Create event poster providing visual information to attendees ||
 
-### QRDB
+### EventDB
 | Responsibilities | Collaborators |
 |-----|-----|
-| Store created QR codes |
+| Store events with corresponding QR codes ||
 
-### QRDBConnector
+### EventDBConnector
 | Responsibilities | Collaborators |
 |-----|-----|
-| Connects to the Firebase Firestore database| QRDB |
+| Connects to the Firestore database | EventDB |
 
 
 ## Attendee
@@ -83,13 +83,13 @@
 ### AdministratorRemove
 | Responsibilities | Collaborators |
 |-----|-----|
-| Be able to remove events ||
+| Be able to remove events | EventDB |
 | Be able to remove profiles ||
 | Be able to remove images ||
 
 ### AdministratorBrowse
 | Responsibilities | Collaborators |
 |-----|-----|
-| Be able to browse events ||
+| Be able to browse events | EventDB |
 | Be able to browse profiles ||
 | Be able to browse images ||
