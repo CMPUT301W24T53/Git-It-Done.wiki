@@ -44,7 +44,7 @@
 | Responsibilities | Collaborators |
 |-----|-----|
 | Increase number of times an attendee has checked in to an event| AttendeeDB |
-| Check-in by scanning QR code | QRDB |
+| Check-in by scanning QR code | EventDB |
 
 ### AttendeeProfileManager
 | Responsibilities | Collaborators |
