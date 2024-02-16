@@ -1,5 +1,6 @@
 ## UI Mockup
-// pictures
+![Group 8](https://github.com/CMPUT301W24T53/Git-It-Done/assets/90409909/6a9ca8ba-43a3-469c-afdb-db82cab998ad)
+
 
 ## Storyboard
 ### Attendee 
