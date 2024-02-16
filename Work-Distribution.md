@@ -2,5 +2,5 @@
  - Repo created - Dylan
 ## Project 2
  - Wiki created - Dylan
- - UI storyboard finalization and touch-ups - Dylan
+ - UI storyboard: organizer, finalization, and touch-ups - Dylan
 
