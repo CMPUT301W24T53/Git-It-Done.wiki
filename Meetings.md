@@ -13,19 +13,19 @@
 
 ## Meeting 3: Feb 7, 2024
  - Online
- - Most Attended
+ - All Attended
  - Topics:
    - Divided work for project part 2
 
 ## Meeting 4: Feb 12, 2024
  - Online
- - Most Attended
+ - All Attended
  - Topics:
    - Check in on status of work and allocating people who had finished their portions to work on ui/storyboard
 
 ## Meeting 5: Feb 15, 2024
  - In person
- - ### Attendance:
+ - Attendance:
    - [x] Dylan
    - [x] Kiru
    - [x] Alex
