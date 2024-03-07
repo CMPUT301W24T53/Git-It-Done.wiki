@@ -34,4 +34,29 @@
    - [ ] Jared
  - Topics:
    - Finalizing work for part 2 and arranging meeting to discuss work for part 3
+
+## Meeting 6: Feb 25, 2024
+ - Online
+ - Attendance:
+   - [x] Dylan
+   - [x] Kiru
+   - [x] Alex
+   - [x] Jake
+   - [ ] Sanika
+   - [ ] Jared
+ - Topics:
+   - Discussing what we want to do for part 3 and distributing work
+
+## Meeting 7: Feb 29, 2024
+ - Online
+ - Attendance:
+   - [x] Dylan
+   - [x] Kiru
+   - [x] Alex
+   - [x] Jake
+   - [x] Sanika
+   - [x] Jared
+ - Topics:
+   - Further Discussion
+   - TA clarification of project points and required aspects for part 3
   
