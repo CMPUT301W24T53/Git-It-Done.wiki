@@ -10,5 +10,7 @@
  - Project backlog: Touch-ups and final edits - Sanika
  - StoryBoard: organizer for attendee's part - Haoze
  - Mockups: making UI mockups for attendees, organized and add notes to each UI mockup - Haoze
+## Project 3
+ - User Profile - Dylan
 
 
