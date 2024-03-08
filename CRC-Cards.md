@@ -39,6 +39,10 @@
 |-----|-----|
 | Connects to the Firestore database | EventDB |
 
+### Event
+| Gets event information | EventDB |
+| Sets event information | EventDB |
+
 
 ## Attendee
 
@@ -74,6 +78,13 @@
 |-----|-----|
 | Connects to the Firestore database| AttendeeDB |
 
+### Attendee
+| Responsibilities | Collaborators |
+|-----|-----|
+| Gets attendee information | AttendeeDB |
+| Sets attendee information | AttendeeDB |
+
+
 
 ## Both
 
@@ -97,3 +108,8 @@
 | Be able to browse events | EventDB |
 | Be able to browse profiles | AttendeeDB |
 | Be able to browse images | AttendeeDB |
+
+### Administrator
+| Responsibilities | Collaborators |
+| Gets administrator information |  |
+| Sets administrator information |  |
