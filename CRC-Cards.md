@@ -40,6 +40,8 @@
 | Connects to the Firestore database | EventDB |
 
 ### Event
+| Responsibilities | Collaborators |
+|-----|-----|
 | Gets event information | EventDB |
 | Sets event information | EventDB |
 
@@ -110,6 +112,8 @@
 | Be able to browse images | AttendeeDB |
 
 ### Administrator
+| Responsibilities | Collaborators |
+|-----|-----|
 | Responsibilities | Collaborators |
 | Gets administrator information |  |
 | Sets administrator information |  |
