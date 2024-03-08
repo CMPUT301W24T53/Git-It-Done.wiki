@@ -114,6 +114,5 @@
 ### Administrator
 | Responsibilities | Collaborators |
 |-----|-----|
-| Responsibilities | Collaborators |
 | Gets administrator information |  |
 | Sets administrator information |  |
