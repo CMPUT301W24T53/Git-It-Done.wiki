@@ -16,12 +16,18 @@
  - All Attended
  - Topics:
    - Divided work for project part 2
+     - Dylan - GitHub wiki
+     - Jared - Storyboard
+     - Kiru - CRC cards
+     - Jake - backlog
+     - Alex - backlog 
+     - Sanika - Mockups
 
 ## Meeting 4: Feb 12, 2024
  - Online
  - All Attended
  - Topics:
-   - Check in on status of work and allocating people who had finished their portions to work on ui/storyboard
+   - Check in on status of work and allocating people who had finished their portions to work on ui mockups/storyboard
 
 ## Meeting 5: Feb 15, 2024
  - In person
@@ -46,9 +52,16 @@
    - [ ] Jared
  - Topics:
    - Discussing what we want to do for part 3 and distributing work
+     - Alex - QR code
+     - Dylan - User Profile
+     - Jake - Browse Events / events sigh in
+     - Kiru - Notifications
+     - Sanika - Admininstrator
+     - Jared - Organizer attendee map
+
 
 ## Meeting 7: Feb 29, 2024
- - Online
+ - In Person
  - Attendance:
    - [x] Dylan
    - [x] Kiru
@@ -56,6 +69,18 @@
    - [x] Jake
    - [x] Sanika
    - [x] Jared
+ - Topics:
+   - Further Discussion
+   - TA clarification of project points and required aspects for part 3
+
+## Meeting 8: Feb 7, 2024
+ - In Person
+ - Attendance:
+   - [x] Dylan
+   - [x] Kiru
+   - [x] Alex
+   - [x] Jake
+   - [x] Sanika
  - Topics:
    - Further Discussion
    - TA clarification of project points and required aspects for part 3
