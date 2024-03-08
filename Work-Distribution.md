@@ -16,5 +16,9 @@
  - Attendee home page - Thomas
  - Notifications - Thomas
  - CRC Cards update - Thomas
+ - Browse events page - Haoze
+ - Events details page - Haoze
+ - Events sign up - Haoze
+
 
 
