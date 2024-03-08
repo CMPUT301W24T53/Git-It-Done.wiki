@@ -1,5 +1,5 @@
 ## UI Mockup
-![Group 8](https://github.com/CMPUT301W24T53/Git-It-Done/assets/90409909/6a9ca8ba-43a3-469c-afdb-db82cab998ad)
+![UI Mockup](https://github.com/CMPUT301W24T53/Git-It-Done/assets/24503855/1ae3792e-f71c-440e-93f4-e83fe17e0630)
 
 
 ## Storyboard
