@@ -15,5 +15,6 @@
  - App launch page - Thomas
  - Attendee home page - Thomas
  - Notifications - Thomas
+ - CRC Cards update - Thomas
 
 
