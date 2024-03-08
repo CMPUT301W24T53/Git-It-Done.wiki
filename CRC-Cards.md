@@ -86,6 +86,11 @@
 | Gets attendee information | AttendeeDB |
 | Sets attendee information | AttendeeDB |
 
+### Notifications
+| Responsibilities | Collaborators |
+|-----|-----|
+| Gets notification information | |
+| Sets notification information | |
 
 
 ## Both
