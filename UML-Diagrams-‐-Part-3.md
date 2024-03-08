@@ -3,3 +3,7 @@ Dylan - Attendee user options
 
 Thomas - Notifications
 ![NotificationsUML](https://github.com/CMPUT301W24T53/Git-It-Done/assets/90361480/8e82a6ff-f5d6-4d38-b66f-bb5136704ccf)
+
+Haoze -  Browse Events
+![image](https://github.com/CMPUT301W24T53/Git-It-Done/assets/90409909/7dd9c6b9-0ff2-4509-ab13-6b2eee3cd07d)
+
