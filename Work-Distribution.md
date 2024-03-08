@@ -12,5 +12,8 @@
  - Mockups: making UI mockups for attendees, organized and add notes to each UI mockup - Haoze
 ## Project 3
  - User Profile - Dylan
+ - App launch page - Thomas
+ - Attendee home page - Thomas
+ - Notifications - Thomas
 
 
