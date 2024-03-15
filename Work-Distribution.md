@@ -19,6 +19,16 @@
  - Browse events page - Haoze
  - Events details page - Haoze
  - Events sign up - Haoze
-
+ - Browse events page - Sanika
+ - Admin Events details page - Sanika
+ - Browse profiles - Sanika
+## Project 4
+ - User Profile - Dylan
+ - Organizer attendee tracking and data metrics - Dylan
+ - Full implementation of push notifications from both attendee and organizer side - Thomas
+ - Complete the browse and delete images for the admin role - Sanika
+ - Browse, delete profiles of participants - Sanika
+ - My events page, events signed up to attend - Haoze
+ - Generator two QR code image, create a new event for organizer to fill out all the event details - Alex
 
 
