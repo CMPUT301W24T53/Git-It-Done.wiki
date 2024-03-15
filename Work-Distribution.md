@@ -29,6 +29,6 @@
  - Complete the browse and delete images for the admin role - Sanika
  - Browse, delete profiles of participants - Sanika
  - My events page, events signed up to attend - Haoze
- - Generator two QR code image, create a new event for organizer to fill out all the event details - Alex
+ - Generate two QR code images, create a new event for organizer to fill out all the event details - Alex
 
 
