@@ -22,6 +22,8 @@
  - Browse events page - Sanika
  - Admin Events details page - Sanika
  - Browse profiles - Sanika
+ - Attendee QR code - Alex
+ - Events details page - Alex
 ## Project 4
  - User Profile - Dylan
  - Organizer attendee tracking and data metrics - Dylan
