@@ -84,4 +84,16 @@
  - Topics:
    - Further Discussion
    - TA clarification of project points and required aspects for part 3
+
+## Meeting 9: March 14, 2024
+ - In Person
+ - Attendance:
+   - [x] Dylan
+   - [x] Kiru
+   - [x] Alex
+   - [x] Jake
+   - [x] Sanika
+ - Topics:
+   - Work Distribution
+   - TA clarification of project points and required aspects for part 3
   
