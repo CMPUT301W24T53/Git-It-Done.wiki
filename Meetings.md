@@ -108,6 +108,12 @@
    - [x] Abu
  - Topics:
    - Work Distribution
+   - More unittests
+   - Update backlog and CRC cards
+   - Put related files/code into folders/packages
+   - Develop-> unit test -> implementation test
+   - Merge UML diagrams
+   - Update repo regularly
  - March 14 - March 21 Contributions:
    - Thomas: Fully implemented push notifications for both attendees and organizer
 
