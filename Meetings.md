@@ -18,7 +18,7 @@
    - Divided work for project part 2
      - Dylan - GitHub wiki
      - Jared - Storyboard
-     - Kiru - CRC cards
+     - Thomas- CRC cards
      - Jake - backlog
      - Alex - backlog 
      - Sanika - Mockups
@@ -33,7 +33,7 @@
  - In person
  - Attendance:
    - [x] Dylan
-   - [x] Kiru
+   - [x] Thomas
    - [x] Alex
    - [x] Jake
    - [x] Sanika
@@ -45,7 +45,7 @@
  - Online
  - Attendance:
    - [x] Dylan
-   - [x] Kiru
+   - [x] Thomas
    - [x] Alex
    - [x] Jake
    - [ ] Sanika
@@ -64,7 +64,7 @@
  - In Person
  - Attendance:
    - [x] Dylan
-   - [x] Kiru
+   - [x] Thomas
    - [x] Alex
    - [x] Jake
    - [x] Sanika
@@ -77,7 +77,7 @@
  - In Person
  - Attendance:
    - [x] Dylan
-   - [x] Kiru
+   - [x] Thomas
    - [x] Alex
    - [x] Jake
    - [x] Sanika
@@ -89,11 +89,27 @@
  - In Person
  - Attendance:
    - [x] Dylan
-   - [x] Kiru
+   - [x] Thomas
    - [x] Alex
    - [x] Jake
    - [x] Sanika
  - Topics:
    - Work Distribution
    - TA clarification of project points and required aspects for part 3
-  
+
+## Meeting 10: March 21, 2024
+ - In Person
+ - Attendance:
+   - [ ] Dylan
+   - [x] Thomas
+   - [x] Alex
+   - [x] Jake
+   - [x] Sanika
+   - [x] Abu
+ - Topics:
+   - Work Distribution
+ - March 14 - March 21 Contributions:
+   - Thomas: Fully implemented push notifications for both attendees and organizer
+
+ - March 21 - March 28 Planned Contributions:
+   
