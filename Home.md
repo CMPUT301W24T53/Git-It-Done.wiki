@@ -7,6 +7,7 @@
 * jgranosk jgranoski
 * haoze7 HaozeSun777
 * zxie8 yeaka
+* mir3 AbuDubu
 
 ## Project Part 2 
 1. [CRC Cards](https://github.com/CMPUT301W24T53/Git-It-Done/wiki/CRC-Cards)
