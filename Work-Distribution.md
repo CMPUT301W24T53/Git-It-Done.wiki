@@ -33,4 +33,7 @@
  - My events page, events signed up to attend - Haoze
  - Generate two QR code images - Alex
  - Create a new event for organizer to fill out all the event details - Alex
+ - organizer see attendee checkins - Abu
+ - organizer see how many times user checked in - Abu
+ - organizer re-use QR codes - Abu
 
