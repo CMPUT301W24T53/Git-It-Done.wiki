@@ -116,7 +116,13 @@
    - Update repo regularly
  - Prior Week Contributions:
    - Thomas: Fully implemented push notifications for both attendees and organizer
+   - Alex: Generate two QR code images
+   - Alex: Create a new event for organizer to fill out all the event details
+
 
  - Upcoming Week Planned Contributions:
    - Thomas: US 01.10.01 and US 01.11.01, edits to push notifications (sort by date)
+   - Alex: Upload the QR code images to firebase
+   - Alex: US 01.06.01, share a generator QR code image feature
+   - Alex: ScanQRCode Page need to optimized 
    
