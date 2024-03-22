@@ -108,7 +108,7 @@
    - [x] Abu
  - Topics:
    - Work Distribution
-   - More unittests
+   - More unit tests
    - Update backlog and CRC cards
    - Put related files/code into folders/packages
    - Develop-> unit test -> implementation test
@@ -118,11 +118,21 @@
    - Thomas: Fully implemented push notifications for both attendees and organizer
    - Alex: Generate two QR code images
    - Alex: Create a new event for organizer to fill out all the event details
-
-
+   - Sanika: Updated XML layouts for individual event display (Added event time and location)
+   - Sanika: Successfully working version of 'delete events' feature
  - Upcoming Week Planned Contributions:
    - Thomas: US 01.10.01 and US 01.11.01, edits to push notifications (sort by date)
    - Alex: Upload the QR code images to firebase
    - Alex: US 01.06.01, share a generator QR code image feature
    - Alex: ScanQRCode Page need to optimized 
-   
+   - Sanika: Add search functionality for browse events and browse profiles
+   - Sanika: Scanning unique QR code for admin access
+ - TA Feedback:
+   - Get most functionalities/user stories working until next week
+   - Work on unit testing/ merge UML diagrams
+   - Finish the project one week before due date to work on final touch ups
+   - Use unique QR code for admin access. 
+     Workflow: When we choose ADMIN role, user is directed to QR code scanner. If the QR code matches the unique 
+     admin QR code in Firebase then user is granted administrator access. Admin is directed to ADMIN tasks page, he can choose from Browse and delete 
+     events, profiles and events.
+   - Project is marked on relative app quality of other teams. Mandatory to have a search feature (search bar) while browsing events, profiles or images.
