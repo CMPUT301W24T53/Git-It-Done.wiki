@@ -114,8 +114,9 @@
    - Develop-> unit test -> implementation test
    - Merge UML diagrams
    - Update repo regularly
- - March 14 - March 21 Contributions:
+ - Prior Week Contributions:
    - Thomas: Fully implemented push notifications for both attendees and organizer
 
- - March 21 - March 28 Planned Contributions:
+ - Upcoming Week Planned Contributions:
+   - Thomas: US 01.10.01 and US 01.11.01
    
