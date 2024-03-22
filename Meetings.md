@@ -103,7 +103,7 @@
    - [ ] Dylan
    - [x] Thomas
    - [x] Alex
-   - [x] Jake
+   - [x] Haoze
    - [x] Sanika
    - [x] Abu
  - Topics:
@@ -116,7 +116,9 @@
    - Update repo regularly
  - Prior Week Contributions:
    - Thomas: Fully implemented push notifications for both attendees and organizer
+   - Haoze: Implemented MyEventsPage for attendee
 
  - Upcoming Week Planned Contributions:
    - Thomas: US 01.10.01 and US 01.11.01
+   - Haoze: Add search bar for browse events, sort events on MyEventsPage by date
    
