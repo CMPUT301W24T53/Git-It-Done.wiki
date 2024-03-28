@@ -151,3 +151,13 @@
 
  - Upcoming Week Planned Contributions:
    - Thomas: Fixing push notifications to only send to attendees of a certain event, not all users of the app
+
+ - Minutes:
+   - Recorded demo for backup if fails during demo
+   - Soft deadline for next week to show TA
+   - Do set up prior to demo for already existing values in app/firebase
+   - Make sure laptop can connect to projector as that is how demo will be shown
+   - Update UML
+   - Update storyboard if there are UI changes
+
+
