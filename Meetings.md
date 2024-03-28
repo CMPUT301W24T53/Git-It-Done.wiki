@@ -136,3 +136,18 @@
      admin QR code in Firebase then user is granted administrator access. Admin is directed to ADMIN tasks page, he can choose from Browse and delete 
      events, profiles and events.
    - Project is marked on relative app quality of other teams. Mandatory to have a search feature (search bar) while browsing events, profiles or images.
+
+## Meeting 11: March 28, 2024
+ - In Person
+ - Attendance:
+   - [x] Dylan
+   - [x] Thomas
+   - [x] Alex
+   - [x] Jake
+   - [ ] Sanika
+   - [ ] Abu
+ - Prior Week Contributions:
+   - Thomas: Implemented organizer being able to view list of participants for an event they made as well as allowing an optional limit on participants
+
+ - Upcoming Week Planned Contributions:
+   - Thomas: Fixing push notifications to only send to attendees of a certain event, not all users of the app
