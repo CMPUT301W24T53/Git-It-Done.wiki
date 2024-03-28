@@ -29,7 +29,7 @@
  - Organizer attendee tracking and data metrics - Dylan
  - Full implementation of push notifications from both attendee and organizer side - Thomas
  - Complete the browse and delete images for the admin role - Sanika
- - Browse, delete profiles of participants - Haoze
+ - Browse, delete profiles of participants - Sanika, Haoze
  - My events page, events signed up to attend - Haoze
  - Generate two QR code images - Alex
  - Create a new event for organizer to fill out all the event details - Alex
