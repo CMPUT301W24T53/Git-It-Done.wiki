@@ -160,4 +160,22 @@
    - Update UML
    - Update storyboard if there are UI changes
 
+## Meeting 12: April 4, 2024
+ - In Person
+ - Attendance:
+   - [ ] Dylan
+   - [ ] Thomas
+   - [x] Alex
+   - [x] Haoze
+   - [x] Sanika
+   - [x] Abu
+ - To do before deadline:
+   - Have the git hub wiki ready (update UML diagram, merge all into 1; update storyboard...)
+   - Important parts to show during the demo: Geoloacation tracking (the map), organizer push notifications pop up, QR codes......
+   - Testings (unit test and intent test)
+   - practice the demo before the demo
+   - Finish your part and add back buttons to your page
+   - Event picture display
+
+
 
