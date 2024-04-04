@@ -4,7 +4,6 @@
 * dcpaton KevinOLeavryVEVO 
 * yoo2 Kiruuuu
 * gawade sanikagawade
-* jgranosk jgranoski
 * haoze7 HaozeSun777
 * zxie8 yeaka
 * mir3 AbuDubu
