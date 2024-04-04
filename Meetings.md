@@ -175,7 +175,5 @@
    - Testings (unit test and intent test)
    - practice the demo before the demo
    - Finish your part and add back buttons to your page
-   - Event picture display
-
-
+   - Add real examples before demo (real names, real event names, etc)
 
