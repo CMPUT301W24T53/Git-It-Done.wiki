@@ -19,7 +19,7 @@
      - Dylan - GitHub wiki
      - Jared - Storyboard
      - Thomas- CRC cards
-     - Jake - backlog
+     - Haoze - backlog
      - Alex - backlog 
      - Sanika - Mockups
 
@@ -35,7 +35,7 @@
    - [x] Dylan
    - [x] Thomas
    - [x] Alex
-   - [x] Jake
+   - [x] Haoze
    - [x] Sanika
    - [ ] Jared
  - Topics:
@@ -47,14 +47,14 @@
    - [x] Dylan
    - [x] Thomas
    - [x] Alex
-   - [x] Jake
+   - [x] Haoze
    - [ ] Sanika
    - [ ] Jared
  - Topics:
    - Discussing what we want to do for part 3 and distributing work
      - Alex - QR code
      - Dylan - User Profile
-     - Jake - Browse Events / events sigh in
+     - Haoze - Browse Events / events sigh in
      - Kiru - Notifications
      - Sanika - Admininstrator
      - Jared - Organizer attendee map
@@ -66,7 +66,7 @@
    - [x] Dylan
    - [x] Thomas
    - [x] Alex
-   - [x] Jake
+   - [x] Haoze
    - [x] Sanika
    - [x] Jared
  - Topics:
@@ -79,7 +79,7 @@
    - [x] Dylan
    - [x] Thomas
    - [x] Alex
-   - [x] Jake
+   - [x] Haoze
    - [x] Sanika
  - Topics:
    - Further Discussion
@@ -91,7 +91,7 @@
    - [x] Dylan
    - [x] Thomas
    - [x] Alex
-   - [x] Jake
+   - [x] Haoze
    - [x] Sanika
  - Topics:
    - Work Distribution
@@ -103,7 +103,7 @@
    - [ ] Dylan
    - [x] Thomas
    - [x] Alex
-   - [x] Jake
+   - [x] Haoze
    - [x] Sanika
    - [x] Abu
  - Topics:
@@ -143,7 +143,7 @@
    - [x] Dylan
    - [x] Thomas
    - [x] Alex
-   - [x] Jake
+   - [x] Haoze
    - [ ] Sanika
    - [ ] Abu
  - Prior Week Contributions:
