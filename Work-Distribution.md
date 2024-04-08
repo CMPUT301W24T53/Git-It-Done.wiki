@@ -26,6 +26,7 @@
  - Events details page - Alex
 ## Project 4
  - User Profile - Dylan
+ - User Profile Picture Upload/Delete/Generation - Dylan
  - Organizer attendee tracking and data metrics - Dylan
  - Full implementation of push notifications from both attendee and organizer side - Thomas
  - Complete the browse and delete images for the admin role - Sanika
