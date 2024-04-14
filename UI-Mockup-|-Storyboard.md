@@ -19,8 +19,9 @@
 ![Group 16](https://github.com/CMPUT301W24T53/Git-It-Done/assets/24503855/c4a6ee55-cbea-4655-8356-f6f333062676)
 
 ### Administrator
-![Admin](https://github.com/CMPUT301W24T53/Git-It-Done/assets/24503855/3acfaa72-4068-4747-bc24-1c0ca5699b69)
-![Screenshot 2024-04-14 164304](https://github.com/CMPUT301W24T53/Git-It-Done/assets/113639122/c0bb0501-9ff6-4dee-b5b7-e92b8badd063)
+### ![Admin](https://github.com/CMPUT301W24T53/Git-It-Done/assets/24503855/3acfaa72-4068-4747-bc24-1c0ca5699b69)
+![ADMIN role](https://github.com/CMPUT301W24T53/Git-It-Done/assets/113639122/e44d9c7a-5177-4027-b4f9-48ae35bc25e0)
+
 
 
 ### Organizer
