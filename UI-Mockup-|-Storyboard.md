@@ -1,4 +1,4 @@
-# Final
+## # Final
 ## UI Mockup
 ![UI-Mockup](https://github.com/CMPUT301W24T53/Git-It-Done/assets/24503855/dc832343-2db0-40b8-be94-04de703cc607)
 ## Storyboard
@@ -20,6 +20,8 @@
 
 ### Administrator
 ![Admin](https://github.com/CMPUT301W24T53/Git-It-Done/assets/24503855/3acfaa72-4068-4747-bc24-1c0ca5699b69)
+![Screenshot 2024-04-14 164304](https://github.com/CMPUT301W24T53/Git-It-Done/assets/113639122/c0bb0501-9ff6-4dee-b5b7-e92b8badd063)
+
 
 ### Organizer
 ![Organizer](https://github.com/CMPUT301W24T53/Git-It-Done/assets/24503855/0b2eb6e1-773e-46e6-ac49-ef80f00af584)
